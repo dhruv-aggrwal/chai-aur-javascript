@@ -29,4 +29,4 @@ console.log(3 +
 
   console.log(typeof "Dhruv") // string
   console.log(typeof null)// object
-  console.log(typeof undefined)
+  console.log(typeof undefined) // undefined
